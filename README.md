@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Gumtree Ad API](#gumtree-ad-api) | `/v2/gumtree/ad` | 2 | Read one Gumtree ad, including price, location, condition, and the published time. |
-| [Gumtree Search API](#gumtree-search-api) | `/v2/gumtree/search` | 2 | List Gumtree classifieds for a keyword or a search URL, with price and location. |
+| [Gumtree Ad API](#gumtree-ad-api) | `/v2/gumtree/ad` | 200 | Read one Gumtree ad, including price, location, condition, and the published time. |
+| [Gumtree Search API](#gumtree-search-api) | `/v2/gumtree/search` | 200 | List Gumtree classifieds for a keyword or a search URL, with price and location. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Gumtree ad, including price, location, condition, and the published time.
 
-`GET | POST https://api.piloterr.com/v2/gumtree/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/gumtree/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -169,7 +169,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Gumtree classifieds for a keyword or a search URL, with price and location.
 
-`GET | POST https://api.piloterr.com/v2/gumtree/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/gumtree/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -343,7 +343,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/gumtree/ad` **2**, `/v2/gumtree/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/gumtree/ad` **200**, `/v2/gumtree/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Gumtree API return?
 
