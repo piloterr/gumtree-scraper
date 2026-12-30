@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php ad.php
 
 $params = http_build_query([
-    'query' => 'https://www.gumtree.com/p/other-bikes/2025-giant-ar1-medium-gravel-bike/1805940481',
+    'query' => 'https://www.gumtree.com/p/sofas-couches/two-soft-leather-sofas-see-details-below-at-haven-trust-charity-shop/1805500270',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/gumtree/ad?' . $params);

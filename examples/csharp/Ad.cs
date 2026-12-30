@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.gumtree.com/p/other-bikes/2025-giant-ar1-medium-gravel-bike/1805940481");
+    "query=" + Uri.EscapeDataString("https://www.gumtree.com/p/sofas-couches/two-soft-leather-sofas-see-details-below-at-haven-trust-charity-shop/1805500270");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/gumtree/ad?" + query);
 var body = await response.Content.ReadAsStringAsync();

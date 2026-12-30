@@ -14,7 +14,7 @@ public class AdExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.gumtree.com/p/other-bikes/2025-giant-ar1-medium-gravel-bike/1805940481");
+        String query = "query=" + enc("https://www.gumtree.com/p/sofas-couches/two-soft-leather-sofas-see-details-below-at-haven-trust-charity-shop/1805500270");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/gumtree/ad?" + query))

@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/gumtree/ad")
-uri.query = URI.encode_www_form('query' => 'https://www.gumtree.com/p/other-bikes/2025-giant-ar1-medium-gravel-bike/1805940481')
+uri.query = URI.encode_www_form('query' => 'https://www.gumtree.com/p/sofas-couches/two-soft-leather-sofas-see-details-below-at-haven-trust-charity-shop/1805500270')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

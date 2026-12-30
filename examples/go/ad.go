@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.gumtree.com/p/other-bikes/2025-giant-ar1-medium-gravel-bike/1805940481")
+	params.Set("query", "https://www.gumtree.com/p/sofas-couches/two-soft-leather-sofas-see-details-below-at-haven-trust-charity-shop/1805500270")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/gumtree/ad?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

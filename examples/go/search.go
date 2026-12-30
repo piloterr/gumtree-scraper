@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "bicycle")
+	params.Set("query", "iphone")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/gumtree/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
